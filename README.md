@@ -129,7 +129,18 @@ https://vir010.github.io/multi-clinic/
 - Best Practices — лучшие практики.
 - SEO — поисковая оптимизация.
 
-Фактические результаты Lighthouse будут добавлены после проведения тестирования опубликованной версии. Целевой показатель по заданию — более 90 баллов.
+Фактические результаты Google PageSpeed Insights (мобильная версия):
+
+| Категория | Результат |
+|---|---:|
+| Performance — производительность | 95 |
+| Accessibility — доступность | 91 |
+| Best Practices — лучшие практики | 100 |
+| SEO — поисковая оптимизация | 100 |
+
+Все четыре показателя превышают целевой порог в 90 баллов.
+
+Отчёт: https://pagespeed.web.dev/analysis/https-vir010-github-io-multi-clinic/2boiboqgkzfbtzfmn5ha6d?form_factor=mobile
 
 ## Назначение проекта
 
